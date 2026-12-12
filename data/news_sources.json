@@ -14,7 +14,7 @@
     "status": {
       "is_live": false,
       "http_code": 403,
-      "verified_at": "2026-12-11T20:13:04.738843Z"
+      "verified_at": "2026-12-12T18:59:49.624934Z"
     }
   },
   {
@@ -32,7 +32,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:04.825406Z"
+      "verified_at": "2026-12-12T18:59:49.751463Z"
     }
   },
   {
@@ -50,7 +50,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:06.172821Z"
+      "verified_at": "2026-12-12T18:59:51.521511Z"
     }
   },
   {
@@ -68,7 +68,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:06.365841Z"
+      "verified_at": "2026-12-12T18:59:51.759599Z"
     }
   },
   {
@@ -86,7 +86,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:06.729964Z"
+      "verified_at": "2026-12-12T18:59:52.242501Z"
     }
   },
   {
@@ -104,7 +104,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:06.866942Z"
+      "verified_at": "2026-12-12T18:59:52.907630Z"
     }
   },
   {
@@ -122,7 +122,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:07.908062Z"
+      "verified_at": "2026-12-12T18:59:54.258633Z"
     }
   },
   {
@@ -140,7 +140,7 @@
     "status": {
       "is_live": false,
       "http_code": 401,
-      "verified_at": "2026-12-11T20:13:07.955963Z"
+      "verified_at": "2026-12-12T18:59:54.480443Z"
     }
   },
   {
@@ -158,7 +158,7 @@
     "status": {
       "is_live": false,
       "http_code": 401,
-      "verified_at": "2026-12-11T20:13:08.015421Z"
+      "verified_at": "2026-12-12T18:59:54.621002Z"
     }
   },
   {
@@ -176,7 +176,7 @@
     "status": {
       "is_live": false,
       "http_code": 403,
-      "verified_at": "2026-12-11T20:13:08.116090Z"
+      "verified_at": "2026-12-12T18:59:54.783359Z"
     }
   },
   {
@@ -194,7 +194,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:08.186485Z"
+      "verified_at": "2026-12-12T18:59:54.979282Z"
     }
   },
   {
@@ -212,7 +212,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:08.249328Z"
+      "verified_at": "2026-12-12T18:59:55.088276Z"
     }
   },
   {
@@ -230,7 +230,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:08.580054Z"
+      "verified_at": "2026-12-12T18:59:55.562421Z"
     }
   },
   {
@@ -248,7 +248,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:08.661264Z"
+      "verified_at": "2026-12-12T18:59:55.847095Z"
     }
   },
   {
@@ -266,7 +266,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:08.771004Z"
+      "verified_at": "2026-12-12T18:59:55.966375Z"
     }
   },
   {
@@ -284,7 +284,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:08.886010Z"
+      "verified_at": "2026-12-12T18:59:56.126484Z"
     }
   },
   {
@@ -302,7 +302,7 @@
     "status": {
       "is_live": false,
       "http_code": 403,
-      "verified_at": "2026-12-11T20:13:08.956690Z"
+      "verified_at": "2026-12-12T18:59:56.234917Z"
     }
   },
   {
@@ -320,7 +320,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:10.076817Z"
+      "verified_at": "2026-12-12T18:59:57.905426Z"
     }
   },
   {
@@ -338,7 +338,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:11.014153Z"
+      "verified_at": "2026-12-12T18:59:58.802354Z"
     }
   },
   {
@@ -356,7 +356,7 @@
     "status": {
       "is_live": false,
       "http_code": 403,
-      "verified_at": "2026-12-11T20:13:11.057876Z"
+      "verified_at": "2026-12-12T18:59:58.847790Z"
     }
   },
   {
@@ -374,7 +374,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:12.425460Z"
+      "verified_at": "2026-12-12T19:00:00.697785Z"
     }
   },
   {
@@ -392,7 +392,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:12.713624Z"
+      "verified_at": "2026-12-12T19:00:01.150795Z"
     }
   },
   {
@@ -410,7 +410,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:12.775998Z"
+      "verified_at": "2026-12-12T19:00:01.357968Z"
     }
   },
   {
@@ -428,7 +428,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:12.898954Z"
+      "verified_at": "2026-12-12T19:00:01.441761Z"
     }
   },
   {
@@ -446,7 +446,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:16.428196Z"
+      "verified_at": "2026-12-12T19:00:04.359426Z"
     }
   },
   {
@@ -464,7 +464,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:17.592186Z"
+      "verified_at": "2026-12-12T19:00:05.621679Z"
     }
   },
   {
@@ -482,7 +482,7 @@
     "status": {
       "is_live": false,
       "http_code": 403,
-      "verified_at": "2026-12-11T20:13:17.617388Z"
+      "verified_at": "2026-12-12T19:00:05.775956Z"
     }
   },
   {
@@ -500,7 +500,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:18.555101Z"
+      "verified_at": "2026-12-12T19:00:06.421791Z"
     }
   },
   {
@@ -518,7 +518,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:18.700418Z"
+      "verified_at": "2026-12-12T19:00:06.522482Z"
     }
   },
   {
@@ -536,7 +536,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:18.914036Z"
+      "verified_at": "2026-12-12T19:00:06.798819Z"
     }
   },
   {
@@ -554,7 +554,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:19.109685Z"
+      "verified_at": "2026-12-12T19:00:06.972294Z"
     }
   },
   {
@@ -572,7 +572,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:20.820991Z"
+      "verified_at": "2026-12-12T19:00:08.739518Z"
     }
   },
   {
@@ -588,9 +588,9 @@
       "official_url": "https://www.thejakartapost.com/"
     },
     "status": {
-      "is_live": true,
-      "http_code": 200,
-      "verified_at": "2026-12-11T20:13:21.478113Z"
+      "is_live": false,
+      "http_code": 503,
+      "verified_at": "2026-12-12T19:00:12.666124Z"
     }
   },
   {
@@ -608,7 +608,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:22.023130Z"
+      "verified_at": "2026-12-12T19:00:13.086998Z"
     }
   },
   {
@@ -624,9 +624,9 @@
       "official_url": "https://english.elpais.com/"
     },
     "status": {
-      "is_live": false,
-      "http_code": 403,
-      "verified_at": "2026-12-11T20:13:22.359856Z"
+      "is_live": true,
+      "http_code": 200,
+      "verified_at": "2026-12-12T19:00:14.073638Z"
     }
   },
   {
@@ -644,7 +644,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:23.689935Z"
+      "verified_at": "2026-12-12T19:00:14.658199Z"
     }
   },
   {
@@ -662,7 +662,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:23.850222Z"
+      "verified_at": "2026-12-12T19:00:15.731123Z"
     }
   },
   {
@@ -680,7 +680,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:24.191831Z"
+      "verified_at": "2026-12-12T19:00:15.920111Z"
     }
   },
   {
@@ -698,7 +698,7 @@
     "status": {
       "is_live": true,
       "http_code": 200,
-      "verified_at": "2026-12-11T20:13:24.249101Z"
+      "verified_at": "2026-12-12T19:00:16.176840Z"
     }
   },
   {
@@ -716,7 +716,7 @@
     "status": {
       "is_live": false,
       "http_code": 403,
-      "verified_at": "2026-12-11T20:13:24.328222Z"
+      "verified_at": "2026-12-12T19:00:16.313505Z"
     }
   }
 ]
